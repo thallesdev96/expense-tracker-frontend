@@ -1,0 +1,62 @@
+.summary-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid;
+}
+
+.summary-card.income {
+  border-left-color: #10b981;
+}
+
+.summary-card.expense {
+  border-left-color: #ef4444;
+}
+
+.summary-card.net {
+  border-left-color: #3b82f6;
+}
+
+.summary-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.summary-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.income-value {
+  color: #10b981;
+}
+
+.expense-value {
+  color: #ef4444;
+}
+
+.net-positive {
+  color: #10b981;
+}
+
+.net-negative {
+  color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .summary-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
